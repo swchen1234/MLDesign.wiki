@@ -54,7 +54,7 @@ In practice, we decide the length of training data by running multiple experimen
 * How often do you retrain models? Balance between online metrics and training time.
 
 ## Ref
-[https://arxiv.org/pdf/1810.09591.pdf](#https://arxiv.org/pdf/1810.09591.pdf)
+[https://arxiv.org/pdf/1810.09591.pdf](https://arxiv.org/pdf/1810.09591.pdf)
 
 
 
