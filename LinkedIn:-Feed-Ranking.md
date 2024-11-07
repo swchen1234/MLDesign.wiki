@@ -18,8 +18,7 @@ On the LinkedIn feed, there are five major activity types. Intuitively different
 * Maximizing CTR can be formalized as training a supervised binary classification model. For offline metrics, we normalize cross entropy and AUC to make the model be less sensitive to background CTR.
 
 
-$$ 
-NCE=−1N∑i=1n(1+yi2log(pi))+(1−yi2log(1−pi))−(p*log(p)+ (1−p)*log(1−p))NCE = \frac{-\frac{1}{N} \sum_{i=1}^n \left(\frac{1+y_i} {2} \log(p_i)\right) + \left(\frac{1-y_i}{2}\log(1-p_i)\right)} {-(p*\log(p) + (1-p)*\log(1-p))}$$
+$$NCE = \frac{-\frac{1}{N} \sum_{i=1}^n \left(\frac{1+y_i} {2} \log(p_i)\right) + \left(\frac{1-y_i}{2}\log(1-p_i)\right)} {-(p*\log(p) + (1-p)*\log(1-p))}$$
 
 ### Online Metrics
 For **nonstationary** data, offline metrics are usually not a good indicator of good performance. Online metrics need to reflect the level of engagement of users once models have been deployed, (i.e., Conversion rate), which is the ratio of clicks with the number of feeds.
