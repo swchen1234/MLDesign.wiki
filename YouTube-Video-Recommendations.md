@@ -68,8 +68,10 @@ Scale out multiple candidate generation services and ranking services.
 
 
 ## Interview Questions:
-What are the following benefits of splitting the candidate generation service and ranking service? (select all correct answers, answer at foot of page.)
-To build, deploy, release each service independently. Reduce memory requirement in each service, so each service can be deployed in individual pods. Scale candidate generation service and ranking service independently. Ranking service can load ML models faster.
+_What are the following benefits of splitting the candidate generation service and ranking service?_
+* To build, deploy, release each service independently. 
+* Reduce memory requirement in each service, so each service can be deployed in individual pods. 
+* Scale candidate generation service and ranking service independently. 
 
 
 
